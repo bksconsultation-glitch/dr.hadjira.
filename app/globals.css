@@ -1,0 +1,53 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;900&family=Inter:wght@400;500;600;700&display=swap');
+
+:root {
+  --clinic-blue: #0b5fa8;
+  --clinic-blue-dark: #08487e;
+  --clinic-blue-light: #e8f1fa;
+  --clinic-gray: #f4f6f8;
+}
+
+* {
+  -webkit-tap-highlight-color: transparent;
+}
+
+html,
+body {
+  background-color: var(--clinic-gray);
+}
+
+body[dir='rtl'] {
+  font-family: 'Tajawal', 'Segoe UI', sans-serif;
+}
+
+body[dir='ltr'] {
+  font-family: 'Inter', 'Tajawal', 'Segoe UI', sans-serif;
+}
+
+/* Smooth scroll for calendar/pipeline horizontal scroll areas */
+.scroll-x {
+  -webkit-overflow-scrolling: touch;
+}
+
+/* Hide scrollbar but keep scrolling (mobile tabs, kanban) */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Focus visibility for accessibility */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid var(--clinic-blue);
+  outline-offset: 2px;
+}
